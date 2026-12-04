@@ -11,6 +11,7 @@ Python SDK for the **MiniMax H3 API** on [Muapi](https://muapi.ai/minimax-h3?utm
 
 ## Related Projects
 
+- [MiniMax-H4-API](https://github.com/Anil-matcha/MiniMax-H4-API) — watchlist client for the MiniMax H4 API keyword (H4 is unannounced); runs on the live H3 endpoints today.
 - [MiniMax H3 text-to-video playground](https://muapi.ai/playground/minimax-h3-text-to-video) — Try the primary SDK workflow in the browser before integrating it.
 - [MiniMax-H3-Spicy-API](https://github.com/Anil-matcha/MiniMax-H3-Spicy-API) — compare the eight H3, H3 Max and H3 Max Turbo Spicy (relaxed-moderation) video endpoints with schemas, pricing and examples.
 - [awesome-minimax-h3-prompts](https://github.com/Anil-matcha/awesome-minimax-h3-prompts) — Prompt gallery with runnable MuAPI examples and creator-ready video references.
