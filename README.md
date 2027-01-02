@@ -9,6 +9,17 @@ Python SDK for the **MiniMax H3 API** on [Muapi](https://muapi.ai/minimax-h3?utm
 <p align="center"><a href="https://youtu.be/C_46zmUEHnQ"><img src="https://i.ytimg.com/vi/C_46zmUEHnQ/maxresdefault.jpg" width="720"></a></p>
 <p align="center"><a href="https://youtu.be/C_46zmUEHnQ"><b>▶ Watch: How to Access MiniMax Hailuo H3 API (Step-by-Step Guide): Native 2K Video Generation with Sound</b></a></p>
 
+<!-- packages:start -->
+## 📦 Install
+
+| Model | Use | Install |
+| --- | --- | --- |
+| MiniMax H3 | JavaScript / TypeScript | [`npm install minimax-h3-api`](https://www.npmjs.com/package/minimax-h3-api) |
+| MiniMax H3 | n8n | community node [`n8n-nodes-minimax-h3-api`](https://www.npmjs.com/package/n8n-nodes-minimax-h3-api) |
+
+These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys); every run is billed.
+<!-- packages:end -->
+
 ## Related Projects
 
 - [MiniMax H3 API on Hugging Face](https://huggingface.co/Muapi/MiniMax-H3-API) — model card, pricing and OpenAPI file
